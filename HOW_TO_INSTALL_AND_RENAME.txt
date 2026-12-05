@@ -1,0 +1,68 @@
+================================================================================
+  वैदिक पंचांग, राधा नाम जप व ऑफ़लाइन कुंडली Android App
+  HOW TO INSTALL APK ON YOUR PHONE (3 MINUTES) & RENAME IN 10 SECONDS
+================================================================================
+
+--------------------------------------------------------------------------------
+METHOD A: बिना Android Studio के 3 मिनट में APK पाएँ (FREE GitHub Actions)
+--------------------------------------------------------------------------------
+1. https://github.com पर अपना निःशुल्क (Free) अकाउंट खोलें और एक नया
+   Repository बनाएँ (Private या Public — कोई भी चलेगा)।
+2. इस ZIP को अपने कंप्यूटर/फ़ोन में Extract (Unzip) करें और अंदर के सभी
+   फ़ोल्डर व फ़ाइलें (सहित `.github/workflows/android-ci.yml`) GitHub
+   Repository में Upload / Push करें।
+3. ऊपर दिए गए "Actions" टैब पर क्लिक करें -> "Build Android APK & Run
+   Astrology Tests" अपने आप चलना शुरू हो जाएगा (~3 मिनट)।
+4. हरा टिक (Green Checkmark) आने पर उस Run को खोलें और नीचे "Artifacts"
+   सेक्शन से **`vedic-panchang-debug-apk`** डाउनलोड करें।
+5. डाउनलोड हुई ZIP में `app-debug.apk` मिलेगा — इसे अपने Android फ़ोन में
+   भेजें, टैप करें और Install करें! (100% ऑफ़लाइन Airplane Mode में भी चलेगा।)
+
+--------------------------------------------------------------------------------
+METHOD B: Android Studio से सीधे Build करें
+--------------------------------------------------------------------------------
+1. Android Studio (Ladybug / Meerkat या नया) खोलें -> Open Folder ->
+   `vedic-panchang-android-v1-final` चुनें (JDK 17 + Android SDK 36)।
+2. Terminal में चलाएँ:
+   - JUnit 50-date x 5-city टेस्ट:   gradle :core:astrology:test
+   - Debug APK बनाएँ:               gradle assembleDebug
+     (आउटपुट: app/build/outputs/apk/debug/app-debug.apk)
+   - Play Store Release AAB बनाएँ:   gradle bundleRelease
+     (आउटपुट: app/build/outputs/bundle/release/app-release.aab)
+
+--------------------------------------------------------------------------------
+10-SECOND WHITE-LABEL REBRANDING GUIDE (ऐप का नाम, लोगो और WhatsApp बदलें)
+--------------------------------------------------------------------------------
+केवल ये 3 फ़ाइलें बदलें — पूरी ऐप, 5-पेज PDF और सभी Share Cards अपने आप अपडेट होंगे:
+
+1) फ़ाइल: `core/config/src/main/java/com/vedicpanchang/core/config/AppBrandConfig.kt`
+   ये 3 लाइनें (और WhatsApp नंबर) बदलें:
+     const val APP_DISPLAY_NAME: String = "आपका अंतिम ऐप नाम"     // Line 1
+     const val BRAND_NAME: String = "आपका संस्थान / ब्रांड नाम"    // Line 2
+     const val EXPERT_NAME: String = "पं. अंकित शर्मा"            // Line 3
+     const val WHATSAPP_NUMBER: String = "+91-XXXXXXXXXX"
+     const val WHATSAPP_DIGITS_ONLY: String = "91XXXXXXXXXX"
+
+2) फ़ाइल: `app/src/main/res/values/brand_config.xml`
+   फ़ोन के होम-स्क्रीन आइकन का नाम बदलें:
+     <string name="app_name">आपका अंतिम ऐप नाम</string>
+
+3) फ़ाइल: `app/src/main/res/drawable/ic_brand_logo.xml`
+   इस फ़ाइल को अपने अंतिम Vector Logo (SVG -> Android VectorDrawable) से
+   Replace कर दें।
+
+--------------------------------------------------------------------------------
+PLAY STORE 2026 & DPDP COMPLIANCE CHECKLIST (READY)
+--------------------------------------------------------------------------------
+- targetSdk = 36, compileSdk = 36, minSdk = 24, Edge-to-Edge enabled.
+- Privacy: android:allowBackup="false" + data_extraction_rules.xml (excludes
+  BOTH <cloud-backup> and <device-transfer>) + backup_rules.xml (API <= 30).
+- Play Data Safety Form: Select "No, this app does not collect or share any
+  user data" (100% on-device Room/DataStore + local SAF JSON Backup).
+- Play Payments Policy: Live 1-on-1 human consultation only (no external paid
+  digital PDF checkout inside the app).
+- Content Policy: Zero disease-cure or guaranteed-outcome claims; mandatory
+  respectful disclaimer included in Settings, Consultation, and PDF Page 5.
+- Personal Play Console Closed Testing: Recruit 16-20 testers so >= 12 remain
+  opted-in continuously for 14 days before Production submission.
+================================================================================

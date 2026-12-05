@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- WHITE-LABEL VECTOR LOGO PLACEHOLDER (1-file swap with your final SVG/VectorDrawable) -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <path
+        android:fillColor="#FFFBF2"
+        android:pathData="M0,0h108v108h-108z" />
+    <path
+        android:strokeColor="#7A1C1C"
+        android:strokeWidth="4"
+        android:fillColor="#00000000"
+        android:pathData="M14,14h80v80h-80z" />
+    <path
+        android:strokeColor="#C59B27"
+        android:strokeWidth="2"
+        android:fillColor="#00000000"
+        android:pathData="M20,20h68v68h-68z" />
+    <!-- Symbolic Vedic Diamond & Bindu Crest -->
+    <path
+        android:strokeColor="#7A1C1C"
+        android:strokeWidth="3"
+        android:fillColor="#FAF3E3"
+        android:pathData="M54,28 L80,54 L54,80 L28,54 Z" />
+    <path
+        android:fillColor="#C59B27"
+        android:pathData="M54,46 A8,8 0 1,0 54,62 A8,8 0 1,0 54,46 Z" />
+</vector>

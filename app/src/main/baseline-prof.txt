@@ -1,0 +1,3 @@
+HSPLcom/vedicpanchang/app/MainActivity;->onCreate(Landroid/os/Bundle;)V
+HSPLcom/vedicpanchang/core/astrology/PanchangCalculator;->calculatePanchang(Ljava/time/LocalDate;Lcom/vedicpanchang/core/astrology/CityLocation;)Lcom/vedicpanchang/core/astrology/PanchangDay;
+HSPLcom/vedicpanchang/core/astrology/Ephemeris;->calculateSunriseSunset(Ljava/time/LocalDate;Lcom/vedicpanchang/core/astrology/CityLocation;)Lkotlin/Pair;

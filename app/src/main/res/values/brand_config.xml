@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- SINGLE SOURCE OF TRUTH FOR ANDROID LAUNCHER NAME (1-file swap) -->
+<resources>
+    <string name="app_name">वैदिक पंचांग व साधना</string>
+</resources>
